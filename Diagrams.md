@@ -1,4 +1,14 @@
 
+# class
+
+<img width="700" height="454" alt="classDiagram" src="https://github.com/user-attachments/assets/72ae5536-0c78-49c6-a750-a1d470dbdcd8" />
+
+# Sequence 
+
+<img width="700" height="800" alt="Untitled diagram-2025-11-21-192604" src="https://github.com/user-attachments/assets/0f88f21d-1f78-41af-8d80-f41e104e77d0" />
+# State 
+<img width="500" height="607" alt="statediagram" src="https://github.com/user-attachments/assets/cee93d99-20fa-47f6-aedf-1e89866e2722" />
+
 
 # Data Flow Diagrams - Fingerprint Room Access Control System 
 ## Level 0 - Context Diagram
@@ -19,36 +29,9 @@
 
 ## Level 2 - Fingerprint Enrollment Process (Process 6.0)
 <img width="1920" height="1080" alt="Level 2 - Fingerprint Enrollment Process (Process 6 0)" src="https://github.com/user-attachments/assets/2aba8aad-621d-4644-beee-ac16aefe1c28" />
-# class
-
-<img width="700" height="454" alt="classDiagram" src="https://github.com/user-attachments/assets/72ae5536-0c78-49c6-a750-a1d470dbdcd8" />
-
-# Sequence 
-
-<img width="700" height="800" alt="Untitled diagram-2025-11-21-192604" src="https://github.com/user-attachments/assets/0f88f21d-1f78-41af-8d80-f41e104e77d0" />
-State
-
-```mermaid
-stateDiagram-v2
-    [*] --> Idle
-
-    Idle : Waiting for finger
 
 
 
-    Idle --> WaitingForScan : Finger placed
-    WaitingForScan --> Scanning : Capture fingerprint
-
-    Scanning --> Matching : Send fingerprint data to server
-    Matching --> Verified : Match found & time allowed
-    Matching --> Rejected : No match or time not allowed
-
-    Verified --> LoggingSuccess : Log access granted
-    LoggingSuccess --> UnlockDoor : Trigger door mechanism
-    UnlockDoor --> Idle : Door opens, return to idle
-
-    Rejected --> LoggingFailure : Log access denied
-    LoggingFailure --> Idle : Show error indicator
 
 
 graph TB
