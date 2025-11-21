@@ -6,6 +6,32 @@ Sequence
 
 <img width="700" height="800" alt="Untitled diagram-2025-11-21-192604" src="https://github.com/user-attachments/assets/0f88f21d-1f78-41af-8d80-f41e104e77d0" />
 
+```mermaid
+sequenceDiagram
+    participant T as Teacher
+    participant F as Fingerprint Scanner
+    participant B as Backend Server
+    participant DB as Database
+    participant D as Door Lock
+
+    T->>F: Places finger on scanner
+    F->>F: Extract fingerprint template
+    F->>B: Send template + device_id + timestamp
+
+    B->>DB: Match fingerprint
+    DB-->>B: Return identity + schedule
+
+    alt Valid fingerprint AND allowed time
+        B->>DB: Log CheckInLog(status=Granted)
+        B-->>F: Access granted
+        F->>D: Unlock door
+        D-->>T: Door opens
+    else No match OR unauthorized time
+        B->>DB: Log CheckInLog(status=Denied)
+        B-->>F: Access denied
+        F-->>T: Show red LED / denial message
+    end
+
 State
 
 ```mermaid
