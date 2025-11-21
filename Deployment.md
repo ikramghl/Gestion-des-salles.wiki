@@ -1,8 +1,8 @@
 This page describes how to deploy the Gestion-des-salles Flutter web application using GitHub and Vercel, including Firebase integration and build instructions.
 
-## 1. Flutter Web Build
-
 ### 1.1 Ensure Flutter is Installed and Configured
+
+Run the following commands to check your Flutter and Dart versions, switch to the stable channel, upgrade Flutter, and enable web support:
 
 ```bash
 flutter --version
@@ -11,11 +11,11 @@ flutter channel stable
 flutter upgrade
 flutter config --enable-web
 
----
 
-### 1.2 Verify Connected Devices
+1.2 Verify Connected Devices
 
-```bash
+Check which devices (emulators or browsers) are available for Flutter:
+
 flutter devices
 
 
