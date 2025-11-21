@@ -1,7 +1,7 @@
 This page describes how to deploy the **Gestion-des-salles** Flutter web application using **GitHub** and **Vercel**, including Firebase integration and build instructions.
 
 
-# Deployment Workflow Overview
+#1. Deployment Workflow Overview
 
 The deployment workflow consists of the following steps:
 
@@ -16,9 +16,9 @@ This workflow ensures continuous deployment, easy updates, and seamless integrat
 ![vercel](https://github.com/user-attachments/assets/8ce436bd-f30e-4b0d-ae4f-8b6788363ce3)
 ---
 
-# 1. Flutter Web Build
+# 2. Flutter Web Build
 
-## 1.1  Ensure Flutter is installed and configured
+## 2.1  Ensure Flutter is installed and configured
 
 Run the following commands to check your Flutter and Dart versions, switch to the stable channel, upgrade Flutter, and enable web support:
 
@@ -31,7 +31,7 @@ flutter config --enable-web
 
 ```
 
-## 1.2  Verify connected devices
+## 2.2  Verify connected devices
 
 ```bash
 
@@ -39,7 +39,7 @@ flutter devices
 
 ```
 
-## 1.3 Navigate to your project folder
+## 2.3 Navigate to your project folder
 
 ```bash
 
@@ -48,7 +48,7 @@ flutter pub get
 
 ``` 
 
-## 1.4 Run the app locally for testing
+## 2.4 Run the app locally for testing
 
 ```bash
 
@@ -56,7 +56,7 @@ flutter run -d chrome
 
 ``` 
 
-# 2. Build Command for Deployment
+# 3. Build Command for Deployment
 
 Run the following to create a production-ready web build:
 
@@ -74,9 +74,9 @@ build/web
 
 ``` 
 
-# 3. GitHub → Vercel Integration
+# 4. GitHub → Vercel Integration
 
-## 1. Push your Flutter project to GitHub:
+## 4.1 Push your Flutter project to GitHub:
 
 ```bash
 
@@ -86,10 +86,10 @@ git push origin main
 
 ```
 
-## 2. Log in to [Vercel](https://vercel.com/)
+## 4.2 Log in to [Vercel](https://vercel.com/)
  and import your repository.
 
-## 3. Configure build settings:
+## 4.3 Configure build settings:
 
 Framework Preset: Other
 
@@ -109,9 +109,9 @@ build/web
 
   ```
 
-## 4. Vercel automatically builds and deploys your project after each push to GitHub.
+## 5. Vercel automatically builds and deploys your project after each push to GitHub.
 
-## 5. Access the live application at the URL provided by Vercel
+## 6. Access the live application at the URL provided by Vercel
 
 https://gestion-des-salles-l4fp-lescrh3fb-ikram-s-projects-10a02058.vercel.app/
 
