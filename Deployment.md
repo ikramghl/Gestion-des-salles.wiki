@@ -3,7 +3,7 @@ This page describes how to deploy the **Gestion-des-salles** Flutter web applica
 ---
 # 1. Flutter Web Build
 
-## 1.  Ensure Flutter is installed and configured:
+## 1.  Ensure Flutter is installed and configured
 
 Run the following commands to check your Flutter and Dart versions, switch to the stable channel, upgrade Flutter, and enable web support:
 
@@ -14,7 +14,7 @@ flutter channel stable
 flutter upgrade
 flutter config --enable-web .
 
-## 2.  Verify connected devices:
+## 2.  Verify connected devices
 
 flutter devices
 
@@ -38,17 +38,17 @@ Output directory: build/web
 
 # 3. GitHub → Vercel Integration
 
-Push your Flutter project to GitHub:
+## 1. Push your Flutter project to GitHub:
 
 git add .
 git commit -m "Prepare for Vercel deployment"
 git push origin main
 
 
-Log in to [Vercel](https://vercel.com/)
+## 2. Log in to [Vercel](https://vercel.com/)
  and import your repository.
 
-Configure build settings:
+## 3. Configure build settings:
 
 Framework Preset: Other
 
@@ -62,9 +62,9 @@ Output Directory:
 build/web
 
 
-Vercel automatically builds and deploys your project after each push to GitHub.
+## 4. Vercel automatically builds and deploys your project after each push to GitHub.
 
-Access the live application at the URL provided by Vercel, for example:
+## 5. Access the live application at the URL provided by Vercel
 
 https://gestion-des-salles-l4fp-lescrh3fb-ikram-s-projects-10a02058.vercel.app/
 
