@@ -1,7 +1,7 @@
 This page describes how to deploy the **Gestion-des-salles** Flutter web application using **GitHub** and **Vercel**, including Firebase integration and build instructions.
 
 
-# 1. Deployment Workflow Overview
+# 1. Workflow Overview
 
 The deployment workflow consists of the following steps:
 
