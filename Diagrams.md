@@ -1,13 +1,13 @@
 
-# class
+# Class Diagram
 
 <img width="700" height="454" alt="classDiagram" src="https://github.com/user-attachments/assets/72ae5536-0c78-49c6-a750-a1d470dbdcd8" />
 
-# Sequence 
+# Sequence Diagram
 
 <img width="700" height="800" alt="Untitled diagram-2025-11-21-192604" src="https://github.com/user-attachments/assets/0f88f21d-1f78-41af-8d80-f41e104e77d0" />
 
-# State 
+# State Diagram
 
 <img width="500" height="607" alt="statediagram" src="https://github.com/user-attachments/assets/cee93d99-20fa-47f6-aedf-1e89866e2722" />
 
