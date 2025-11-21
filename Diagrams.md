@@ -4,4 +4,8 @@ class
 
 Sequence 
 
-<img width="500" height="500" alt="Untitled diagram-2025-11-21-192604" src="https://github.com/user-attachments/assets/0f88f21d-1f78-41af-8d80-f41e104e77d0" />
+<img width="700" height="800" alt="Untitled diagram-2025-11-21-192604" src="https://github.com/user-attachments/assets/0f88f21d-1f78-41af-8d80-f41e104e77d0" />
+
+State
+
+https://mermaid.live/edit#pako:eNpdk01v2zAMhv-KoMMOgxP4I6ljHXZpEWDAusPSrcDmHQSJtrXZkiHL7bYg_32UVKdpdBKp9yEpUjpSYSRQRifHHdwp3lo-rJ7yWhNcP97_JKvVB_JR9hA9fnmLkUeunNItaYwlDW7ARoU_DdCLYG_sQXBNGNkHFRl7LkBG8ZXGY36jfWBGbvnoZgsv4UertKt1BM8qj9xzJ7qIHEDLSz2R3HHiDJnAPi0lnvUe_gZWNQokwsGPF5oxxjvyoAYgvO_N81LtG-4L_ALhAvfZkCGg2Apt3CsUsXMGj30ybYshDrMQME0Io4PwaGDvtVuSXQk9-1X3Rvy-M5iGkQerWt9O6c0BRMe1mobIXgiX8SERbDOCnhJiATurfWNUmG3kzne6qHTPVe-H8KZSCVpdFbroLhIeOvNMwFpMq7RUgjuDE6AJba2SlDk7Q0IHsAP3Jj36eDV1HQxQU4ZbCQ2fe1fTWp8QG7n-bsywkNbMbbcY8yhfHzBlDe8nL8HnAPYWJ-ooK4s8xKDsSP9QtsqzdF1t07RKqzK_udlkVUL_en-6XRebPMs3ZZWm2TbPTwn9FxJn6922KnZpXpRVWaa7tEgoSIX3uo_fKPym03_OFRMA
