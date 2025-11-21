@@ -1,5 +1,19 @@
 This page describes how to deploy the **Gestion-des-salles** Flutter web application using **GitHub** and **Vercel**, including Firebase integration and build instructions.
 
+
+# Deployment Workflow Overview
+
+The deployment workflow consists of the following steps:
+
+1. **Local Development:** Developers work on their machines, testing features in Flutter Web.  
+2. **Version Control:** Push code to GitHub using Git.  
+3. **Continuous Deployment:** Vercel automatically fetches the repository and triggers a build.  
+4. **Build & Deployment:** Flutter Web app is compiled, prepared, and deployed.  
+5. **Live Application:** Access the application via the Vercel URL.  
+
+This workflow ensures continuous deployment, easy updates, and seamless integration between Flutter Web, Firebase, and Vercel.
+
+![vercel](https://github.com/user-attachments/assets/8ce436bd-f30e-4b0d-ae4f-8b6788363ce3)
 ---
 
 # 1. Flutter Web Build
@@ -103,7 +117,7 @@ https://gestion-des-salles-l4fp-lescrh3fb-ikram-s-projects-10a02058.vercel.app/
 
 
 
-![vercel](https://github.com/user-attachments/assets/8ce436bd-f30e-4b0d-ae4f-8b6788363ce3)
+
 
 
 
