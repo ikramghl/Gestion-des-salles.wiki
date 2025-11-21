@@ -12,16 +12,14 @@ State
 stateDiagram-v2
     [*] --> Idle
 
-    state Idle {
-        Idle: Waiting for finger
-    }
+    Idle : Waiting for finger
 
     Idle --> WaitingForScan : Finger placed
     WaitingForScan --> Scanning : Capture fingerprint
 
     Scanning --> Matching : Send fingerprint data to server
-    Matching --> Verified : Match found & Time allowed
-    Matching --> Rejected : No match or not allowed
+    Matching --> Verified : Match found & time allowed
+    Matching --> Rejected : No match or time not allowed
 
     Verified --> LoggingSuccess : Log access granted
     LoggingSuccess --> UnlockDoor : Trigger door mechanism
@@ -29,3 +27,4 @@ stateDiagram-v2
 
     Rejected --> LoggingFailure : Log access denied
     LoggingFailure --> Idle : Show error indicator
+
