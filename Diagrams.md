@@ -5,8 +5,8 @@ class
 Sequence 
 
 <img width="700" height="800" alt="Untitled diagram-2025-11-21-192604" src="https://github.com/user-attachments/assets/0f88f21d-1f78-41af-8d80-f41e104e77d0" />
-Level 2 - Dashboard Management (Process 5.0)
-Data Flow Diagrams - Fingerprint Room Access Control System
+
+Data Flow Diagrams - Fingerprint Room Access Control System \n
 Level 0 - Context Diagram
 <img width="508" height="239" alt="Level 0 - Context Diagram" src="https://github.com/user-attachments/assets/ff68501c-0103-43d3-bc95-4c9376462c62" />
 
