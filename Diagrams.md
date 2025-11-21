@@ -8,4 +8,24 @@ Sequence
 
 State
 
-https://mermaid.live/edit#pako:eNpdk01v2zAMhv-KoMMOgxP4I6ljHXZpEWDAusPSrcDmHQSJtrXZkiHL7bYg_32UVKdpdBKp9yEpUjpSYSRQRifHHdwp3lo-[rJ7yWhNcP97_JKvVB_JR9hA9fnmLkUeunNItaYwlDW7ARoU_DdCLYG_sQXBNGNkHFRl7LkBG8ZXGY36jfWBGbvnoZgsv4UertKt1BM8qj9xzJ7qIHEDLSz2R3HHiDJnAPi0lnvUe_gZWNQokwsGPF5oxxjvyoAYgvO_N81LtG-4L_ALhAvfZkCGg2Apt3CsUsXMGj30ybYshDrMQME0Io4PwaGDvtVuSXQk9-1X3Rvy-M5iGkQerWt9O6c0BRMe1mobIXgiX8SERbDOCnhJiATurfWNUmG3kzne6qHTPVe-H8KZSCVpdFbroLhIeOvNMwFpMq7RUgjuDE6AJba2SlDk7Q0IHsAP3Jj36eDV1HQxQU4ZbCQ2fe1fTWp8QG7n-bsywkNbMbbcY8yhfHzBlDe8nL8HnAPYWJ-ooK4s8xKDsSP9QtsqzdF1t07RKqzK_udlkVUL_en-6XRebPMs3ZZWm2TbPTwn9FxJn6922KnZpXpRVWaa7tEgoSIX3uo_fKPym03_OFRMA](https://mermaidchart.com/play?utm_source=mermaid_live_editor&utm_medium=share#pako:eNpdk01v2zAMhv-KoMMOgxP4I6ljHXZpEWDAusPSrcDmHQSJtrXZkiHL7bYg_32UVKdpdBKp9yEpUjpSYSRQRifHHdwp3lo-rJ7yWhNcP97_JKvVB_JR9hA9fnmLkUeunNItaYwlDW7ARoU_DdCLYG_sQXBNGNkHFRl7LkBG8ZXGY36jfWBGbvnoZgsv4UertKt1BM8qj9xzJ7qIHEDLSz2R3HHiDJnAPi0lnvUe_gZWNQokwsGPF5oxxjvyoAYgvO_N81LtG-4L_ALhAvfZkCGg2Apt3CsUsXMGj30ybYshDrMQME0Io4PwaGDvtVuSXQk9-1X3Rvy-M5iGkQerWt9O6c0BRMe1mobIXgiX8SERbDOCnhJiATurfWNUmG3kzne6qHTPVe-H8KZSCVpdFbroLhIeOvNMwFpMq7RUgjuDE6AJba2SlDk7Q0IHsAP3Jj36eDV1HQxQU4ZbCQ2fe1fTWp8QG7n-bsywkNbMbbcY8yhfHzBlDe8nL8HnAPYWJ-ooK4s8xKDsSP9QtsqzdF1t07RKqzK_udlkVUL_en-6XRebPMs3ZZWm2TbPTwn9FxJn6922KnZpXpRVWaa7tEgoSIX3uo_fKPym03_OFRMA)
+```mermaid
+stateDiagram-v2
+    [*] --> Idle
+
+    state Idle {
+        Idle: Waiting for finger
+    }
+
+    Idle --> WaitingForScan : Finger placed
+    WaitingForScan --> Scanning : Capture fingerprint
+
+    Scanning --> Matching : Send fingerprint data to server
+    Matching --> Verified : Match found & Time allowed
+    Matching --> Rejected : No match or not allowed
+
+    Verified --> LoggingSuccess : Log access granted
+    LoggingSuccess --> UnlockDoor : Trigger door mechanism
+    UnlockDoor --> Idle : Door opens, return to idle
+
+    Rejected --> LoggingFailure : Log access denied
+    LoggingFailure --> Idle : Show error indicator
