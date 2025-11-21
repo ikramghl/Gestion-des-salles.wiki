@@ -3,7 +3,7 @@ This page describes how to deploy the **Gestion-des-salles** Flutter web applica
 ---
 # 1. Flutter Web Build
 
-## 1. Ensure Flutter is installed and configured:
+## 1.  Ensure Flutter is installed and configured:
 
 Run the following commands to check your Flutter and Dart versions, switch to the stable channel, upgrade Flutter, and enable web support:
 
@@ -12,33 +12,31 @@ flutter --version
 dart --version
 flutter channel stable
 flutter upgrade
-flutter config --enable-web
+flutter config --enable-web .
 
-Verify connected devices:
+## 2.  Verify connected devices:
 
 flutter devices
 
 
-Navigate to your project folder:
+## 3. Navigate to your project folder:
 
 cd C:\sallemanager
 flutter pub get
 
-
-Run the app locally for testing:
+## 4. Run the app locally for testing:
 
 flutter run -d chrome
 
-2. Build Command for Deployment
+# 2. Build Command for Deployment
 
 Run the following to create a production-ready web build:
 
 flutter/bin/flutter build web --release
 
-
 Output directory: build/web
 
-3. GitHub → Vercel Integration
+# 3. GitHub → Vercel Integration
 
 Push your Flutter project to GitHub:
 
