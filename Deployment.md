@@ -16,22 +16,25 @@ flutter config --enable-web .
 
 ## 2.  Verify connected devices
 
+```bash
 flutter devices
 
 
 ## 3. Navigate to your project folder:
 
+```bash
 cd C:\sallemanager
 flutter pub get
 
 ## 4. Run the app locally for testing:
-
+```bash
 flutter run -d chrome
 
 # 2. Build Command for Deployment
 
 Run the following to create a production-ready web build:
 
+```bash
 flutter/bin/flutter build web --release
 
 Output directory: build/web
