@@ -16,3 +16,14 @@ flutter config --enable-web
 
 ```bash
 flutter devices
+
+
+Navigate to your project folder:
+
+cd C:\sallemanager
+flutter pub get
+
+
+Run the app locally for testing:
+
+flutter run -d chrome
