@@ -11,6 +11,7 @@ flutter channel stable
 flutter upgrade
 flutter config --enable-web
 
+---
 
 ### 1.2 Verify Connected Devices
 
