@@ -4,7 +4,7 @@ This page describes how to deploy the Gestion-des-salles Flutter web application
 
 Run the following commands to check your Flutter and Dart versions, switch to the stable channel, upgrade Flutter, and enable web support:
 
-
+```bash
 flutter --version
 dart --version
 flutter channel stable
@@ -12,7 +12,7 @@ flutter upgrade
 flutter config --enable-web
 
 
-1.2 Verify Connected Devices
+** 1.2 Verify Connected Devices **
 
 Check which devices (emulators or browsers) are available for Flutter:
 
