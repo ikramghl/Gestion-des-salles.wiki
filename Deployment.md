@@ -2,7 +2,7 @@ This page describes how to deploy the Gestion-des-salles Flutter web application
 
 ## 1. Flutter Web Build
 
-1. **Ensure Flutter is installed and configured**
+### 1.1 Ensure Flutter is Installed and Configured
 
 ```bash
 flutter --version
@@ -12,7 +12,7 @@ flutter upgrade
 flutter config --enable-web
 
 
-2. **Verify connected devices**
+### 1.2 Verify Connected Devices
 
 ```bash
 flutter devices
