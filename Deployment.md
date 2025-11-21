@@ -1,6 +1,10 @@
-could you plss edit this markdown codeto put in a wiki page in github : This page describes how to deploy the **Gestion-des-salles** Flutter web application using **GitHub** and **Vercel**, including Firebase integration and build instructions.
+This page describes how to deploy the **Gestion-des-salles** Flutter web application using **GitHub** and **Vercel**, including Firebase integration and build instructions.
 
 ---
+
+![vercel](https://github.com/user-attachments/assets/8ce436bd-f30e-4b0d-ae4f-8b6788363ce3)
+
+
 # 1. Flutter Web Build
 
 ## 1.1  Ensure Flutter is installed and configured
@@ -78,15 +82,21 @@ git push origin main
 
 Framework Preset: Other
 
-Build Command:   ```bash
+Build Command: 
 
-flutter/bin/flutter build web --release      ```
+  ```bash
 
+flutter/bin/flutter build web --release   
 
-Output Directory:   ```bash
+   ```
 
-build/web             ```
+Output Directory:   
 
+```bash
+
+build/web           
+
+  ```
 
 ## 4. Vercel automatically builds and deploys your project after each push to GitHub.
 
