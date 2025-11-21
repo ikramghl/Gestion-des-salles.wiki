@@ -3,7 +3,7 @@ could you plss edit this markdown codeto put in a wiki page in github : This pag
 ---
 # 1. Flutter Web Build
 
-## 1.  Ensure Flutter is installed and configured
+## 1.1  Ensure Flutter is installed and configured
 
 Run the following commands to check your Flutter and Dart versions, switch to the stable channel, upgrade Flutter, and enable web support:
 
@@ -16,36 +16,60 @@ flutter config --enable-web
 
 ```
 
-## 2.  Verify connected devices
+## 1.2  Verify connected devices
+
+```bash
 
 flutter devices
 
+```
 
-## 3. Navigate to your project folder:
+## 1.3 Navigate to your project folder
+
+```bash
 
 cd C:\sallemanager
 flutter pub get
 
-## 4. Run the app locally for testing:
+``` 
+
+## 1.4 Run the app locally for testing
+
+```bash
 
 flutter run -d chrome
+
+``` 
 
 # 2. Build Command for Deployment
 
 Run the following to create a production-ready web build:
 
+```bash
+
 flutter/bin/flutter build web --release
 
-Output directory: build/web
+``` 
+
+Output directory:  
+
+```bash
+
+build/web
+
+``` 
 
 # 3. GitHub → Vercel Integration
 
 ## 1. Push your Flutter project to GitHub:
 
+```bash
+
 git add .
 git commit -m "Prepare for Vercel deployment"
 git push origin main
 
+```
 
 ## 2. Log in to [Vercel](https://vercel.com/)
  and import your repository.
@@ -54,14 +78,14 @@ git push origin main
 
 Framework Preset: Other
 
-Build Command:
+Build Command:   ```bash
 
-flutter/bin/flutter build web --release
+flutter/bin/flutter build web --release      ```
 
 
-Output Directory:
+Output Directory:   ```bash
 
-build/web
+build/web             ```
 
 
 ## 4. Vercel automatically builds and deploys your project after each push to GitHub.
