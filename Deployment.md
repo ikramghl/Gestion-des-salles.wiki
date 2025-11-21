@@ -2,9 +2,6 @@ This page describes how to deploy the **Gestion-des-salles** Flutter web applica
 
 ---
 
-![vercel](https://github.com/user-attachments/assets/8ce436bd-f30e-4b0d-ae4f-8b6788363ce3)
-
-
 # 1. Flutter Web Build
 
 ## 1.1  Ensure Flutter is installed and configured
@@ -103,5 +100,10 @@ build/web
 ## 5. Access the live application at the URL provided by Vercel
 
 https://gestion-des-salles-l4fp-lescrh3fb-ikram-s-projects-10a02058.vercel.app/
+
+
+
+![vercel](https://github.com/user-attachments/assets/8ce436bd-f30e-4b0d-ae4f-8b6788363ce3)
+
 
 
