@@ -25,26 +25,11 @@ The solution integrates **hardware, backend, and frontend** to ensure smooth ope
 
 ---
 
-## 3. System Components & Responsibilities
-
-| Component | Responsibility | Owner |
-|-----------|----------------|-------|
-| **Frontend** (Flutter Web App) | User interface for monitoring and access management | Amina |
-| **Backend** (Firebase Services + Authentication) | Data storage, authentication, logging | Team |
-| **Embedded Layer** (Fingerprint Scanner + Arduino Nano) | Capture and verify fingerprints, send data to backend | Team |
-| **Documentation & Task Tracking** (Bugzilla) | Requirements, task assignments, progress monitoring | Team |
-| **System Architecture & Deployment** (Vercel) | Host web app, deploy updates | Team |
+## 3. 
 
 ---
 
-## 4. High-Level System Architecture
 
-### 4.1 Diagram (Image Placeholder)
-
-Instead of Mermaid (which may not render in GitHub wiki), export a **PNG or SVG diagram** of the system and embed it:
-
-```markdown
-![System Architecture](SystemArchitecture.png)
 
 
 
