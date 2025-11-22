@@ -40,7 +40,7 @@ The project is divided into five main tasks:
 - **System Architecture & Deployment:**web hosting, Vercel CI/CD.
 
 
-<img width="1100" height="650" alt="gitgraph" src="https://github.com/user-attachments/assets/83bc344e-3f4f-4f49-a25a-0902c77645b9" />
+<img width="1300" height="650" alt="gitgraph" src="https://github.com/user-attachments/assets/83bc344e-3f4f-4f49-a25a-0902c77645b9" />
 
 
 
@@ -55,5 +55,5 @@ This system controls classroom access using fingerprint authentication, schedule
 
 
 
-<img width="1663" height="400" alt="n8nworkflow" src="https://github.com/user-attachments/assets/4fb15ba1-8903-460d-af53-fd6e2fd2efc6" />
+<img width="1800" height="400" alt="n8nworkflow" src="https://github.com/user-attachments/assets/4fb15ba1-8903-460d-af53-fd6e2fd2efc6" />
 
