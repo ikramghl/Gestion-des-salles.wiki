@@ -2,7 +2,7 @@
 
 ## 1. Problem Statement
 
-Access to classrooms in our department is currently **random and poorly organized**, leading to:
+Access to classrooms in our department is currently random and poorly organized, leading to:
 
 - Disruptions during lessons  
 - Conflicts over room usage  
@@ -25,14 +25,35 @@ The solution integrates **hardware, backend, and frontend** to ensure smooth ope
 
 ---
 
-## 3. 
+## 3. Project Tasks
+
+The project is divided into five main tasks:
+
+- **Frontend (Flutter App):** interface design, dashboard, monitoring.
+
+- **Backend (Firebase):** authentication, logging, database management.
+
+- **Embedded Layer:** fingerprint scanning, Arduino firmware.
+
+- **Documentation & Task Tracking:** Bugzilla setup, tickets, progress monitoring.
+
+- **System Architecture & Deployment:**web hosting, Vercel CI/CD.
+
+
+<img width="1100" height="650" alt="gitgraph" src="https://github.com/user-attachments/assets/83bc344e-3f4f-4f49-a25a-0902c77645b9" />
+
+
+
 
 ---
 
+## 4. System Workflow & Mechanisms
+
+This system controls classroom access using fingerprint authentication, schedule validation, and automated backend processes.
 
 
 
 
 
-
+<img width="1663" height="400" alt="n8nworkflow" src="https://github.com/user-attachments/assets/4fb15ba1-8903-460d-af53-fd6e2fd2efc6" />
 
